@@ -1,0 +1,20 @@
+{
+  "name": "substrate_interface",
+  "package": "substrate-interface",
+  "version": "1.0.0",
+  "title": "مكتبة substrate_interface — مكتبة substrateinterface للغة APL للغة APL",
+  "description": "مكتبة substrateinterface للغة APL. كلمات عربية للغة APL تلف حزمة substrateinterface.",
+  "entry": "substrate_interface_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "substrate-interface"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "substrate_interface"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-substrate_interface"
+}
